@@ -106,3 +106,7 @@ nav a{font-size:16px;font-weight:600}
 @media(max-width:860px){.hero .soon{max-width:none}}
 @media(min-width:861px){.hero:has(.tagline){grid-template-columns:1.2fr .8fr}h1:has(br){font-size:clamp(36px,4.5vw,58px)}}
 @media(max-width:420px){h1:has(br){font-size:32px}}
+.versus table.apps th,.versus table.apps td{min-width:150px;vertical-align:middle}
+.versus table.apps th:first-child{min-width:170px;white-space:nowrap}
+.pill{display:inline-block;background:#EEF0FF;color:var(--deep);border-radius:14px;padding:6px 12px;font-weight:700;font-size:12px;line-height:18px}
+.swipe{text-align:right;font-size:12px;font-weight:700;color:var(--muted);margin:8px 0}
