@@ -3,86 +3,65 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Vent Fast: talk it through</title>
-<meta name="description" content="An AI companion for talking through how you feel, with check-ins and reflections.">
+<title>Vent Fast: the AI companion for when you need to talk</title>
+<meta name="description" content="Talk through how you feel, make sense of it and take one small step.">
+<link rel="canonical" href="https://ventfast.app/">
 <link rel="icon" href="/img/icon.png">
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
-<header class="top wrap">
-  <a class="brand" href="/"><img src="/img/icon.png" alt="" width="34" height="34">vent fast</a>
-  <nav><a href="/faq/">FAQ</a><a href="/support/">Support</a></nav>
-</header>
+<body class="lavender">
+<header class="top"><a class="logo" href="/" aria-label="Vent Fast home"><img src="/img/icon.png" alt="" width="36" height="36"></a><nav><a href="/about/">About</a><a href="/faq/">FAQ</a></nav></header>
 <main>
 
 <section class="hero wrap">
-  <div>
-    <h1>Somewhere to <em>let it out</em> and make sense of it</h1>
-    <p class="lead">Tell Iris what is going on. Get it into words, spot what keeps coming back, and find a next step.</p>
-    <span class="soon">Coming soon to iPhone</span>
-  </div>
-  <div class="phones">
-    <img class="phone back" src="/img/reflection.webp" alt="A reflection showing feelings from a conversation" width="585" height="1266">
-    <img class="phone front" src="/img/chat.webp" alt="A chat with Iris" width="585" height="1266">
-  </div>
+ <div><h1>Your <em>Pocket Companion</em> for Feeling Clearer</h1>
+  <p class="sub">Tell us how you are feeling and we will help you make sense of it, notice unhelpful patterns and grow.</p>
+  <div class="stats"><div><b>4</b>reply styles</div><div><b>28+</b>topic guides</div><div><b>4</b>free quizzes</div></div>
+  <span class="soon">Coming soon to iPhone</span></div>
+ <div class="phones"><img class="phone back" src="/img/reflection.webp" alt="A reflection in Vent Fast" width="585" height="1266"><img class="phone front" src="/img/chat.webp" alt="A chat with Iris" width="585" height="1266"></div>
 </section>
-
-<section class="wrap opener">
-  <h2>Not sure how to start?</h2>
-  <p>Choose what you want back, then copy the line into your first chat.</p>
-  <input type="radio" name="o" id="listen" checked><input type="radio" name="o" id="practical"><input type="radio" name="o" id="straight">
-  <div class="choices"><label for="listen">Just listen</label><label for="practical">Practical</label><label for="straight">Straight talk</label></div>
-  <blockquote class="o-listen">I had a rough day and I mostly need to get it out. Please just listen for a bit before you suggest anything.</blockquote><blockquote class="o-practical">I keep putting something off and it is getting heavier. Help me find one small step I can take today.</blockquote><blockquote class="o-straight">I think I am being unfair to myself about this, or maybe not. Tell me honestly what you notice.</blockquote>
-  <button id="copy" type="button">Copy opener</button>
+<p class="strip-label">Made for moments like these</p>
+<div class="wrap strip"><span>Overthinking</span><span>Work stress</span><span>Breakups</span><span>Family</span><span>Loneliness</span><span>Cannot sleep</span></div>
+<section class="opener">
+ <h2>Try a first message</h2><p>Copy an opener for a chat with Iris, Vent Fast's AI companion.</p>
+ <p class="label">Choose what you want back</p>
+ <label class="radio"><input type="radio" name="o" value="listen" checked> Just listen</label><label class="radio"><input type="radio" name="o" value="practical"> Practical</label><label class="radio"><input type="radio" name="o" value="straight"> Straight talk</label>
+ <blockquote id="opener">I had a rough day and I mostly need to get it out. Please just listen for a bit before you suggest anything.</blockquote>
+ <button class="btn" id="copy" type="button">Copy opener</button>
+ <p class="meta"><a href="/use/talk-to-ai-about-feelings/">What talking to an AI can and cannot do</a></p>
 </section>
-
 <section class="wrap card split">
-  <div>
-    <h2>Understand the <em>patterns</em> behind a hard week</h2>
-    <p>Iris helps you slow down and look at what is actually going on.</p>
-    <div class="steps"><details name="s" open><summary><b>1</b>Say what is on your mind</summary><p>Type it or say it. Pick how you want Iris to answer: balanced, practical, just listening or straight talk.</p></details><details name="s"><summary><b>2</b>Pick up where you left off</summary><p>Iris keeps the thread of your conversation, and you can save a message analysis to long-term memory.</p></details><details name="s"><summary><b>3</b>Notice what repeats</summary><p>After a longer chat, make a reflection: the feelings that showed up and patterns worth a second look.</p></details><details name="s"><summary><b>4</b>Do one small thing</summary><p>Check in, tick a tiny goal or read an affirmation. Small counts.</p></details></div>
-  </div>
-  <img class="phone" src="/img/home.webp" alt="The Vent Fast home screen" loading="lazy" width="585" height="1266">
+ <div><h2>Understand the <em>emotional patterns</em> holding you back</h2><p class="sub">Iris helps you make sense of what you feel and notice what keeps coming back.</p>
+ <details name="step" data-img="/img/chat.webp" open><summary><b>1</b>Process what you are feeling</summary><p>When your thoughts are tangled, Iris helps you slow down and put words to what is going on.</p></details><details name="step" data-img="/img/home.webp"><summary><b>2</b>Support that keeps the thread</summary><p>Iris picks up from your recent conversation, and you can save things to long-term memory.</p></details><details name="step" data-img="/img/reflection.webp"><summary><b>3</b>Spot patterns you might miss</summary><p>Turn a longer chat into a reflection with the feelings and patterns that showed up.</p></details><details name="step" data-img="/img/home.webp"><summary><b>4</b>Turn insight into action</summary><p>Check in, tick a small goal or read an affirmation.</p></details></div>
+ <img class="phone" id="step-phone" src="/img/chat.webp" alt="Vent Fast screen" width="585" height="1266" loading="lazy">
 </section>
-
-<section class="wrap features"><article class="card feature"><img src="/img/sun-mascot.webp" alt="" loading="lazy"><h3>Daily check-in and goals</h3><p>Mark how you feel and tick off small things like water or daylight.</p></article><article class="card feature"><img src="/img/brain-glasses.webp" alt="" loading="lazy"><h3>Analyze a message</h3><p>Paste a text or add a screenshot and see how it might be read.</p></article><article class="card feature"><img src="/img/trophy-brain.webp" alt="" loading="lazy"><h3>Reflections and insights</h3><p>See your feelings over days and weeks, on a calendar and in charts.</p></article></section>
-
-<section class="wrap card privacy">
-  <p class="kicker">PRIVACY</p>
-  <h2>Know where your words go</h2>
-  <div class="trio">
-    <article><h3>Saved on your phone</h3><p>Chats, check-ins and goals are stored on your device, with an optional PIN lock.</p></article>
-    <article><h3>Asked first</h3><p>Before your chats, photos or voice go to an AI service, the app tells you who receives them. It travels over an encrypted connection.</p></article>
-    <article><h3>Yours to take or delete</h3><p>Export a copy or erase everything from inside the app. We do not sell your data.</p></article>
-  </div>
-  <p><a href="/privacy/">Read the Privacy Policy</a></p>
+<section class="wrap center"><h2>When support actually helps</h2><p class="sub">Example moments people might bring to Iris.</p>
+ <div class="masonry"><article class="card mini"><h3>Late night</h3><p>It is 1 a.m. and you keep replaying one sentence.</p></article><article class="card mini"><h3>After work</h3><p>You need to unload before you walk in the door.</p></article><article class="card mini"><h3>Before a talk</h3><p>You want to practise what to say to your sister.</p></article><article class="card mini"><h3>A confusing text</h3><p>You cannot tell if they are upset or just busy.</p></article><article class="card mini"><h3>A flat week</h3><p>Nothing is wrong exactly, and nothing feels good.</p></article><article class="card mini"><h3>Big decision</h3><p>You keep going round the same two options.</p></article><article class="card mini"><h3>Sunday dread</h3><p>Monday is already loud in your head.</p></article><article class="card mini"><h3>A small win</h3><p>Something went right and you want to notice it.</p></article><article class="card mini"><h3>After an argument</h3><p>You want to cool down before you reply.</p></article></div></section>
+<section class="wrap card">
+ <p class="kicker">PRIVATE BY DESIGN</p><h2>Your private thoughts, handled with care.</h2>
+ <p class="sub">Vent Fast is built for things that feel personal or hard to say out loud.</p>
+ <div class="tilt"><article><h3>Saved on your phone</h3><p>Chats and check-ins live on your device, with an optional PIN lock.</p></article><article><h3>Asked first</h3><p>Before your chats go to an AI service, the app names who receives them. The connection is encrypted.</p></article><article><h3>Never sold</h3><p>We do not sell your data. Export a copy or erase it from inside the app.</p></article></div>
 </section>
-
-<section class="wrap card faq">
-  <h2>Common questions</h2>
-  <div><details><summary>What is Vent Fast?</summary><p>An iPhone app for talking through how you feel with Iris, an AI companion. It also has daily check-ins, small goals, affirmations, reflections on your chats and help reading a confusing message.</p></details><details><summary>Is Iris a therapist?</summary><p>No. Iris is an AI, not a licensed professional. It can be wrong. It does not diagnose and it cannot keep you safe in an emergency.</p></details><details><summary>Where does what I write go?</summary><p>Your chats and check-ins are saved on your phone. To reply and build insights, what you write and any photos or voice you add are sent to an AI service. The app asks before sending your chats, photos or voice. The <a href="/privacy/">Privacy Policy</a> names the providers.</p></details><details><summary>What does it cost?</summary><p>Vent Fast is a subscription, weekly or yearly. The price in your currency is shown in the app before you buy, and it renews until you cancel.</p></details><details><summary>How do I cancel?</summary><p>On your iPhone open Settings, tap your name, then Subscriptions. Deleting the app does not cancel.</p></details><details><summary>How do I delete my data?</summary><p>In the app, open Settings and choose Delete All My Data. Without a subscription, use Help on the subscription screen.</p></details></div>
-</section>
-
-<script>
-document.getElementById('copy').addEventListener('click', function () {
-  var id = document.querySelector('input[name=o]:checked').id;
-  var text = document.querySelector('.o-' + id).textContent;
-  var b = this;
-  navigator.clipboard.writeText(text).then(function () { b.textContent = 'Copied'; }, function () { b.textContent = 'Select the text to copy it'; });
-  setTimeout(function () { b.textContent = 'Copy opener'; }, 2000);
-});
-</script>
+<section class="wrap card common"><div><h2>Common questions</h2><a href="/faq/">See all questions</a></div><div><details><summary>How do I start talking to Iris?</summary><p>Open the app, go to Chat and type or say whatever is on your mind.</p></details><details><summary>Is Iris a real person?</summary><p>No. Iris is an AI.</p></details><details><summary>Where is my chat saved?</summary><p>On your phone. To reply, your words are sent to an AI service, and the app asks you first.</p></details><details><summary>What does it cost?</summary><p>A weekly or yearly subscription. The price is shown before you buy.</p></details><details><summary>Can my business or school offer Iris?</summary><p>There is no business plan today. Write to us if you are interested.</p></details></div></section>
 
 </main>
 <footer class="wrap card foot">
-  <div>
-    <h3>A place to say it out loud.</h3>
-    <p>Talk it through, notice what keeps coming up, and take one small step.</p>
-    <span class="soon">Coming soon to iPhone</span>
-  </div>
-  <div><h4>Vent Fast</h4><a href="/">Home</a><a href="/faq/">FAQ</a><a href="/support/">Support</a></div>
-  <div><h4>Legal</h4><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Use</a></div>
-  <p class="fine">Vent Fast is not therapy, medical care or a crisis service. In an emergency call 911. In the US you can call or text 988 at any time, or text HOME to 741741.<br>&copy; 2026 Vent Fast</p>
+<div class="foot-lead"><h3>When your head will not settle.</h3><p>Talk it through, understand what you are feeling and find a little more clarity.</p><span class="soon">Coming soon to iPhone</span></div>
+<div class="cols">
+<div><h4>Company</h4><a href="/">Home</a><a href="/about/">About</a><a href="/careers/">Careers</a><a href="/support/">Support</a></div>
+<div><h4>Legal</h4><a href="/privacy/">Privacy Policy</a><a href="/terms-of-use/">Terms of Use</a><a href="/terms-and-conditions/">Terms and Conditions</a></div>
+<div><h4>Explore</h4><a href="/faq/">FAQ</a><a href="/blogs/">Blog</a></div>
+<div><h4>Quizzes</h4><a href="/attachment-style-quiz/">Attachment style quiz</a><a href="/love-language-quiz/">Love language quiz</a><a href="/fight-flight-freeze-fawn-quiz/">Fight, flight, freeze or fawn</a><a href="/self-esteem-test/">Self-esteem test</a><a href="/free-quizzes/">All free quizzes</a></div>
+<div><h4>Guides</h4><a href="/vent-online/">Vent online</a><a href="/use/">Topic guides</a><a href="/best-emotional-support-apps/">Best emotional support apps</a><a href="/best-ai-companion-for-emotional-support/">Best AI companion</a><a href="/posts/best-ai-app-to-vent-to.md/">Best AI to vent to</a><a href="/apps-for-overthinking/">Apps for overthinking</a><a href="/posts/is-venting-to-an-ai-healthy.md/">Is venting to AI bad?</a></div>
+<div><h4>Compare</h4><a href="/vent-fast-vs-chatgpt/">Vent Fast vs. ChatGPT</a><a href="/vent-fast-vs-replika/">Vent Fast vs. Replika</a><a href="/vent-fast-vs-wysa/">Vent Fast vs. Wysa</a><a href="/vent-fast-vs-venty/">Vent Fast vs. Venty</a><a href="/vent-fast-vs-talking-buddy/">Vent Fast vs. Talking-Buddy</a><a href="/vent-fast-vs-ash/">Vent Fast vs. Ash</a><a href="/vent-fast-vs-abby/">Vent Fast vs. Abby</a><a href="/ash-alternatives/">Ash alternatives</a></div>
+</div>
+<p class="fine">Vent Fast is not therapy, medical care or a crisis service. If you might hurt yourself or someone else, call 911 now. In the US you can call or text 988, or text HOME to 741741.<br>&copy; 2026 Vent Fast. App names belong to their owners.</p>
 </footer>
+<script>
+var OPENERS={"listen": "I had a rough day and I mostly need to get it out. Please just listen for a bit before you suggest anything.", "practical": "I keep putting something off and it is getting heavier. Help me find one small step I can take today.", "straight": "I think I am being unfair to myself about this, or maybe not. Tell me honestly what you notice."};
+document.querySelectorAll('input[name=o]').forEach(function(r){r.onchange=function(){document.getElementById('opener').textContent=OPENERS[r.value]}});
+document.getElementById('copy').onclick=function(){var b=this;navigator.clipboard.writeText(document.getElementById('opener').textContent).then(function(){b.textContent='Copied'},function(){b.textContent='Select the text to copy it'});setTimeout(function(){b.textContent='Copy opener'},2000)};
+document.querySelectorAll('details[data-img]').forEach(function(d){d.addEventListener('toggle',function(){if(d.open)document.getElementById('step-phone').src=d.dataset.img})});
+</script>
 </body>
 </html>
