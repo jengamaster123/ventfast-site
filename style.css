@@ -73,3 +73,36 @@ textarea{width:100%;font:inherit;border:1px solid var(--line);border-radius:16px
 .fine{grid-column:1/-1}
 .kicker{letter-spacing:.14em;font-size:12px;font-weight:700;color:var(--blue);margin:0 0 8px}
 @media(max-width:860px){.hero,.split,.common,.two,.foot,.tilt,.three,.faqgrid{grid-template-columns:1fr}.cols{grid-template-columns:1fr 1fr}.masonry{columns:1}.tilt article{transform:none!important}.logo{position:static;margin-right:auto}}
+
+/* type scale */
+:root{--ink:#0F1729;--muted:#65758B}
+body{font-size:16px;line-height:1.5}
+h1{font-size:clamp(36px,4.7vw,60px);font-weight:800;line-height:1.02;letter-spacing:0}
+h2{font-size:clamp(28px,2.9vw,36px);line-height:1.12}
+h3{font-size:18px;font-weight:600;line-height:28px;letter-spacing:-.02em}
+nav a{font-size:16px;font-weight:600}
+.sub{font-size:18px;line-height:28px}
+.hero{max-width:1152px}
+.tagline{font-size:20px;line-height:1.5;font-style:italic;max-width:576px}
+.hero .soon{display:block;max-width:280px;text-align:center;background:#6366F1;border-radius:8px}
+.btn{background:#4F46E5}
+.doc{font-size:17px;line-height:28px}
+.doc h1{font-size:clamp(30px,4vw,44px);line-height:1.1}.doc h2{font-size:clamp(24px,2.4vw,28px)}
+.tests{border-top:1px solid var(--line);margin-top:40px;padding-top:16px;scroll-margin-top:16px}
+.tests .radio{display:inline-block;min-height:44px}
+.tests h4{margin:16px 0 4px;font-size:14px}.tests p{margin:4px 0}.test{border-top:1px solid var(--line);padding:4px 0 12px}
+.versus{margin:20px 0 70px}
+.vs-hero{width:calc(100% - 32px);max-width:820px;margin:0 auto;text-align:center}
+.vs-hero h1{font-size:clamp(30px,4vw,44px)}
+.badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:7px 16px;margin-bottom:24px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.vs-note{font-size:14px;color:var(--muted);margin-bottom:20px}
+.versus .doc{max-width:820px}
+.versus .scroll{border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 34px rgba(60,70,150,.08)}
+.versus th,.versus td{padding:16px}.versus th{background:#F8FAFC}
+.app{display:flex;align-items:center;gap:12px}
+.app-icon{display:inline-flex;justify-content:center;align-items:center;width:36px;height:36px;border-radius:10px;background:#EEF0FF;color:var(--deep);font:700 16px Mont,sans-serif;vertical-align:middle;margin-right:8px}
+.app .app-icon{margin:0}
+.cta{width:calc(100% - 32px);max-width:820px;margin:0 auto 24px;text-align:center}
+@media(max-width:860px){.hero .soon{max-width:none}}
+@media(min-width:861px){.hero:has(.tagline){grid-template-columns:1.2fr .8fr}h1:has(br){font-size:clamp(36px,4.5vw,58px)}}
+@media(max-width:420px){h1:has(br){font-size:32px}}
