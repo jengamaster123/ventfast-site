@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vent Fast: talk it through</title>
+<meta name="description" content="An AI companion for talking through how you feel, with check-ins and reflections.">
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top wrap">
+  <a class="brand" href="/"><img src="/img/icon.png" alt="" width="34" height="34">vent fast</a>
+  <nav><a href="/faq/">FAQ</a><a href="/support/">Support</a></nav>
+</header>
+<main>
+
+<section class="hero wrap">
+  <div>
+    <h1>Somewhere to <em>let it out</em> and make sense of it</h1>
+    <p class="lead">Tell Iris what is going on. Get it into words, spot what keeps coming back, and find a next step.</p>
+    <span class="soon">Coming soon to iPhone</span>
+  </div>
+  <div class="phones">
+    <img class="phone back" src="/img/reflection.webp" alt="A reflection showing feelings from a conversation" width="585" height="1266">
+    <img class="phone front" src="/img/chat.webp" alt="A chat with Iris" width="585" height="1266">
+  </div>
+</section>
+
+<section class="wrap opener">
+  <h2>Not sure how to start?</h2>
+  <p>Choose what you want back, then copy the line into your first chat.</p>
+  <input type="radio" name="o" id="listen" checked><input type="radio" name="o" id="practical"><input type="radio" name="o" id="straight">
+  <div class="choices"><label for="listen">Just listen</label><label for="practical">Practical</label><label for="straight">Straight talk</label></div>
+  <blockquote class="o-listen">I had a rough day and I mostly need to get it out. Please just listen for a bit before you suggest anything.</blockquote><blockquote class="o-practical">I keep putting something off and it is getting heavier. Help me find one small step I can take today.</blockquote><blockquote class="o-straight">I think I am being unfair to myself about this, or maybe not. Tell me honestly what you notice.</blockquote>
+  <button id="copy" type="button">Copy opener</button>
+</section>
+
+<section class="wrap card split">
+  <div>
+    <h2>Understand the <em>patterns</em> behind a hard week</h2>
+    <p>Iris helps you slow down and look at what is actually going on.</p>
+    <div class="steps"><details name="s" open><summary><b>1</b>Say what is on your mind</summary><p>Type it or say it. Pick how you want Iris to answer: balanced, practical, just listening or straight talk.</p></details><details name="s"><summary><b>2</b>Pick up where you left off</summary><p>Iris keeps the thread of your conversation, and you can save a message analysis to long-term memory.</p></details><details name="s"><summary><b>3</b>Notice what repeats</summary><p>After a longer chat, make a reflection: the feelings that showed up and patterns worth a second look.</p></details><details name="s"><summary><b>4</b>Do one small thing</summary><p>Check in, tick a tiny goal or read an affirmation. Small counts.</p></details></div>
+  </div>
+  <img class="phone" src="/img/home.webp" alt="The Vent Fast home screen" loading="lazy" width="585" height="1266">
+</section>
+
+<section class="wrap features"><article class="card feature"><img src="/img/sun-mascot.webp" alt="" loading="lazy"><h3>Daily check-in and goals</h3><p>Mark how you feel and tick off small things like water or daylight.</p></article><article class="card feature"><img src="/img/brain-glasses.webp" alt="" loading="lazy"><h3>Analyze a message</h3><p>Paste a text or add a screenshot and see how it might be read.</p></article><article class="card feature"><img src="/img/trophy-brain.webp" alt="" loading="lazy"><h3>Reflections and insights</h3><p>See your feelings over days and weeks, on a calendar and in charts.</p></article></section>
+
+<section class="wrap card privacy">
+  <p class="kicker">PRIVACY</p>
+  <h2>Know where your words go</h2>
+  <div class="trio">
+    <article><h3>Saved on your phone</h3><p>Chats, check-ins and goals are stored on your device, with an optional PIN lock.</p></article>
+    <article><h3>Asked first</h3><p>Before your chats, photos or voice go to an AI service, the app tells you who receives them. It travels over an encrypted connection.</p></article>
+    <article><h3>Yours to take or delete</h3><p>Export a copy or erase everything from inside the app. We do not sell your data.</p></article>
+  </div>
+  <p><a href="/privacy/">Read the Privacy Policy</a></p>
+</section>
+
+<section class="wrap card faq">
+  <h2>Common questions</h2>
+  <div><details><summary>What is Vent Fast?</summary><p>An iPhone app for talking through how you feel with Iris, an AI companion. It also has daily check-ins, small goals, affirmations, reflections on your chats and help reading a confusing message.</p></details><details><summary>Is Iris a therapist?</summary><p>No. Iris is an AI, not a licensed professional. It can be wrong. It does not diagnose and it cannot keep you safe in an emergency.</p></details><details><summary>Where does what I write go?</summary><p>Your chats and check-ins are saved on your phone. To reply and build insights, what you write and any photos or voice you add are sent to an AI service. The app asks before sending your chats, photos or voice. The <a href="/privacy/">Privacy Policy</a> names the providers.</p></details><details><summary>What does it cost?</summary><p>Vent Fast is a subscription, weekly or yearly. The price in your currency is shown in the app before you buy, and it renews until you cancel.</p></details><details><summary>How do I cancel?</summary><p>On your iPhone open Settings, tap your name, then Subscriptions. Deleting the app does not cancel.</p></details><details><summary>How do I delete my data?</summary><p>In the app, open Settings and choose Delete All My Data. Without a subscription, use Help on the subscription screen.</p></details></div>
+</section>
+
+<script>
+document.getElementById('copy').addEventListener('click', function () {
+  var id = document.querySelector('input[name=o]:checked').id;
+  var text = document.querySelector('.o-' + id).textContent;
+  var b = this;
+  navigator.clipboard.writeText(text).then(function () { b.textContent = 'Copied'; }, function () { b.textContent = 'Select the text to copy it'; });
+  setTimeout(function () { b.textContent = 'Copy opener'; }, 2000);
+});
+</script>
+
+</main>
+<footer class="wrap card foot">
+  <div>
+    <h3>A place to say it out loud.</h3>
+    <p>Talk it through, notice what keeps coming up, and take one small step.</p>
+    <span class="soon">Coming soon to iPhone</span>
+  </div>
+  <div><h4>Vent Fast</h4><a href="/">Home</a><a href="/faq/">FAQ</a><a href="/support/">Support</a></div>
+  <div><h4>Legal</h4><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Use</a></div>
+  <p class="fine">Vent Fast is not therapy, medical care or a crisis service. In an emergency call 911. In the US you can call or text 988 at any time, or text HOME to 741741.<br>&copy; 2026 Vent Fast</p>
+</footer>
+</body>
+</html>
